@@ -168,9 +168,6 @@ class Button:
         if event.type == pygame.MOUSEBUTTONDOWN:
             if self.hovered and event.button == 1:
                 return True
-        if event.type == pygame.KEYDOWN:
-            if event.key == pygame.K_RETURN or event.key == pygame.K_SPACE:
-                return True
         return False
     
     def draw(self, screen):
